@@ -1,0 +1,7 @@
+# Ignore class files
+*.class
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
